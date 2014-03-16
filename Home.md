@@ -1,1 +1,2 @@
-Welcome to the box2dlights wiki!
+[How-To]
+[Performance Tuning]
