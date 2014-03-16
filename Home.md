@@ -1,2 +1,2 @@
-[How-To](How-To)
-[Performance Tuning](Performance-Tuning)
+* [How-To](How-To)
+* [Performance Tuning](Performance-Tuning)
