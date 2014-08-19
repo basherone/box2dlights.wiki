@@ -15,6 +15,6 @@ In your render() loop after everything is drawn that you want to be lit:
 
 Remember to dispose():
 
-    rayHandler.dispose():
+    rayHandler.dispose();
 
 For more details, check out this [example](https://github.com/libgdx/box2dlights/blob/master/test/tests/Box2dLightTest.java).
