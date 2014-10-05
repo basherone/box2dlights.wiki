@@ -4,6 +4,10 @@ In ApplicationListener#create:
 
     rayHandler = new RayHandler(world);
 
+You can disable shadows with:
+
+    rayHandler.setShadows(false);
+
 This creates a new white point light.
 
     new PointLight(rayHandler, RAYS_NUM, new Color(1,1,1,1), lightDistance, x, y);
