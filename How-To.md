@@ -14,7 +14,7 @@ This creates a new white point light.
 
 In your render() loop after everything is drawn that you want to be lit:
  
-    rayHandler.setCombinedMatrix(camera.combined);
+    rayHandler.setCombinedMatrix(camera);
     rayHandler.updateAndRender();
 
 Remember to dispose():
